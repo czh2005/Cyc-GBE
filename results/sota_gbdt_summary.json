@@ -1,0 +1,44 @@
+{
+  "CatBoost_Base8_GW05_MAE": {
+    "mol_MAE": 0.40215,
+    "group_MAE": 0.42146,
+    "group_RMSE": 0.5394,
+    "mol_PSR07": 84.22,
+    "group_PSR07": 80.06
+  },
+  "CatBoost_Base8_GW10_MAE": {
+    "mol_MAE": 0.39358,
+    "group_MAE": 0.42234,
+    "group_RMSE": 0.55091,
+    "mol_PSR07": 84.81,
+    "group_PSR07": 81.15
+  },
+  "CatBoost_MultiFP_Macro18_GW05_MAE": {
+    "mol_MAE": 0.4076,
+    "group_MAE": 0.43566,
+    "group_RMSE": 0.55567,
+    "mol_PSR07": 83.96,
+    "group_PSR07": 80.53
+  },
+  "CatBoost_MultiFP_Cham26_GW05_MAE": {
+    "mol_MAE": 0.4068,
+    "group_MAE": 0.43193,
+    "group_RMSE": 0.55546,
+    "mol_PSR07": 83.67,
+    "group_PSR07": 79.45
+  },
+  "CatBoost_MultiFP_Cham26_GW00_MAE": {
+    "mol_MAE": 0.39919,
+    "group_MAE": 0.44124,
+    "group_RMSE": 0.56209,
+    "mol_PSR07": 83.96,
+    "group_PSR07": 79.24
+  },
+  "XGBoost_MultiFP_Cham26_GW05_L1": {
+    "mol_MAE": 0.40425,
+    "group_MAE": 0.41715,
+    "group_RMSE": 0.53096,
+    "mol_PSR07": 83.77,
+    "group_PSR07": 82.61
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "TabularResNet_MultiCham_GW05": {
+    "mol_MAE": 0.42823,
+    "group_MAE": 0.41392,
+    "group_RMSE": 0.54511,
+    "mol_PSR07": 81.72,
+    "group_PSR07": 82.33
+  },
+  "Chemprop_DMPNN_Cham26": {
+    "mol_MAE": 0.41214,
+    "group_MAE": 0.41787,
+    "group_RMSE": 0.56471,
+    "mol_PSR07": 83.29,
+    "group_PSR07": 81.46
+  }
+}

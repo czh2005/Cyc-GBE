@@ -1,0 +1,16 @@
+{
+  "CPMP_600": {
+    "mol_MAE": 0.45422,
+    "group_MAE": 0.55403,
+    "group_RMSE": 0.74368,
+    "mol_PSR07": 79.74,
+    "group_PSR07": 72.83
+  },
+  "DeepGNN_2D": {
+    "mol_MAE": 0.47018,
+    "group_MAE": 0.53197,
+    "group_RMSE": 0.75178,
+    "mol_PSR07": 78.62,
+    "group_PSR07": 73.93
+  }
+}

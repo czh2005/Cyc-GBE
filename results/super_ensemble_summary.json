@@ -1,0 +1,68 @@
+[
+  {
+    "name": "CB_GW050",
+    "mol_MAE": 0.38119,
+    "group_MAE": 0.38899,
+    "group_MAE_no_max": 0.38874,
+    "group_RMSE": 0.49858,
+    "pearson_r": 0.6456,
+    "spearman_rho": 0.5784,
+    "mol_PSR07": 86.02,
+    "group_PSR07": 84.12
+  },
+  {
+    "name": "Chemprop_DMPNN",
+    "mol_MAE": 0.41214,
+    "group_MAE": 0.41787,
+    "group_MAE_no_max": 0.41745,
+    "group_RMSE": 0.56471,
+    "pearson_r": 0.5737,
+    "spearman_rho": 0.5097,
+    "mol_PSR07": 83.29,
+    "group_PSR07": 81.46
+  },
+  {
+    "name": "TabularResNet_GW05",
+    "mol_MAE": 0.42823,
+    "group_MAE": 0.41392,
+    "group_MAE_no_max": 0.41352,
+    "group_RMSE": 0.54511,
+    "pearson_r": 0.5956,
+    "spearman_rho": 0.5211,
+    "mol_PSR07": 81.72,
+    "group_PSR07": 82.33
+  },
+  {
+    "name": "3Way(0.6 CB05 + 0.2 XGB + 0.2 FullFT)",
+    "mol_MAE": 0.38004,
+    "group_MAE": 0.38527,
+    "group_MAE_no_max": 0.38501,
+    "group_RMSE": 0.49281,
+    "pearson_r": 0.6506,
+    "spearman_rho": 0.5843,
+    "mol_PSR07": 86.04,
+    "group_PSR07": 84.63
+  },
+  {
+    "name": "5Way(CB05+XGB+FullFT+Chemprop+ResNet)",
+    "mol_MAE": 0.37619,
+    "group_MAE": 0.37404,
+    "group_MAE_no_max": 0.37373,
+    "group_RMSE": 0.48179,
+    "pearson_r": 0.6566,
+    "spearman_rho": 0.5882,
+    "mol_PSR07": 86.36,
+    "group_PSR07": 86.16
+  },
+  {
+    "name": "5Way_v2(CB05+CB025+FullFT+Chemprop+ResNet)",
+    "mol_MAE": 0.37558,
+    "group_MAE": 0.37267,
+    "group_MAE_no_max": 0.37235,
+    "group_RMSE": 0.4805,
+    "pearson_r": 0.6567,
+    "spearman_rho": 0.5885,
+    "mol_PSR07": 86.59,
+    "group_PSR07": 85.89
+  }
+]

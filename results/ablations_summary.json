@@ -1,0 +1,51 @@
+{
+  "A1_verify": {
+    "mol_MAE": 0.40465,
+    "group_MAE": 0.45744,
+    "group_RMSE": 0.57749,
+    "mol_PSR07": 85.06,
+    "group_PSR07": 78.15
+  },
+  "HeadOnly_Wider315": {
+    "mol_MAE": 0.40127,
+    "group_MAE": 0.465,
+    "group_RMSE": 0.58916,
+    "mol_PSR07": 85.16,
+    "group_PSR07": 76.93
+  },
+  "HeadOnly_3Layer154": {
+    "mol_MAE": 0.39895,
+    "group_MAE": 0.47273,
+    "group_RMSE": 0.60393,
+    "mol_PSR07": 85.55,
+    "group_PSR07": 76.66
+  },
+  "FullFT": {
+    "mol_MAE": 0.39627,
+    "group_MAE": 0.4255,
+    "group_RMSE": 0.53831,
+    "mol_PSR07": 85.39,
+    "group_PSR07": 81.05
+  },
+  "CycDERA_F_only": {
+    "mol_MAE": 0.41806,
+    "group_MAE": 0.53073,
+    "group_RMSE": 0.68454,
+    "mol_PSR07": 82.98,
+    "group_PSR07": 71.85
+  },
+  "CycDERA_P_only": {
+    "mol_MAE": 0.41846,
+    "group_MAE": 0.45568,
+    "group_RMSE": 0.59194,
+    "mol_PSR07": 82.86,
+    "group_PSR07": 77.5
+  },
+  "CycDERA_F_P208": {
+    "mol_MAE": 0.41845,
+    "group_MAE": 0.49574,
+    "group_RMSE": 0.64898,
+    "mol_PSR07": 82.19,
+    "group_PSR07": 75.84
+  }
+}

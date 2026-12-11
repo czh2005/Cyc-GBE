@@ -1,0 +1,60 @@
+{
+  "split_id": "fold0",
+  "seeds": [
+    42,
+    2024,
+    2026
+  ],
+  "inputs": {
+    "roles.csv": "b6e7ad247465eb2fcc23dba93bc44b4dc374681d167f40f02faa8988f5985d9a",
+    "development.csv": "efd45344d834d1b04c726e01a8cd0d2ff8f49a60f78d859e45d6965261448a21",
+    "evaluation_context.csv": "ad9ab203d80f4e82d9ceb6ad8b8ecbb61bfa5f636f25882f7be769d603898df9",
+    "molecular_inputs.npz": "de714360af02e8e7da1bcd9a5fa3a8f3ecba6ab69addd529eb09af3afc3bd11d",
+    "schema.json": "7ffe82489cb33ec1587f60e86b1783da6a42196454ab82c20ee8af3037738953",
+    "../run_modules.py": "1df2972ec1363276b2b5a15e9a9fcdbad731645dfdcbbe5c01976f138844fb24",
+    "../contracts.py": "29fb681facc5a3b1bfbf758fee8cd0a1dd62207c659bd957560b59895df94e68",
+    "../fusion.py": "522d22945c91fa8e00cea4a25b02d6415668d9448867525676f306625db614e5",
+    "../fusion_modules.py": "d91fb77650ebe3cfa6fb050a01743d38a874cf69c6a01d26ef4516571f0dc343",
+    "../data_bridge.py": "7cede249ea58a5e92462a680e3dd731bd2e729e06d572e3aa6ce5850c838fc19",
+    "../models.py": "0bb17eedfe59983565eee144d2e226f570f9d360e15a988063e9fb885f95c9b1",
+    "../group_run.py": "e09b726da2947662947de17cec7033d17a2b675207418b5a7297482b29c403ce",
+    "../baseline.py": "beb4ab6ded8c5ef4ee1293dcd48f28a5c5ca7ff23297c18433b9ead2d7be1b9d",
+    "../supplement_run.py": "1355ac95ccf6e6cedb70cb1d80f7ff34255ea928cdbd591bd4ba07b4b2956650",
+    "reuse_manifest.json": "b06c392860dfc5129567ee52f800b2d3c13b1b5141c134fada55384d3c4b0d52"
+  },
+  "baseline_assets": {
+    "rf_rdkit_208.csv": "bb0a9d1aca281fb3813f2897809fd1de40ccd516cd3cf82ee41866fa750f3631",
+    "rf_feature_receipt.json": "81659c6f789362b423de59f0674ceb306d9e7f7492bac0b30595e6e87ba90039",
+    "rf_fit_receipt.json": "fe1e4139899501526aef2261377707373630e1fdf582464ee947da647aba55fc",
+    "cpmp_protocol.json": "55763bb956149c67b7957248c4e3e479a6c0bcb31d530d36a35d8021f22d896a",
+    "cpmp_feature_receipt.json": "a11eb35865a4a20153690f5767ed87037835110a8f7f96cf412ae40bc5efebfe",
+    "train_cpmp.py": "9bbf2ba3f01a06507bc2d2678359c8124bd044a39c55ced69726f8cf28b3478b",
+    "structures.csv": "30e302efa74e5d355f7dcdbf128cab3cb7f17c5551cc3108be6ae401b03eac70",
+    "features.pkl": "7ac7688a5e16d8ef9956f931c491c71cf9580b92f937c4eca48be8b60f4a2d9e",
+    "transformer.py": "a0d9c3b3e3179b3c339ee0594d8a4b42e9e67dfcd324761e64606e0ad400cf5c",
+    "utils.py": "ea249ed2df1acf758115cae7f2d6531b5a1feafdd2a762c0d2bd251aec668ecd",
+    "LICENSE": "4c3cb55389b99a5a4f5994f6550db43e52cde3788426db8207116d2ded966d48"
+  },
+  "supplement": {
+    "scope": "E0 E1",
+    "graph_epochs": 40,
+    "snapshots": [
+      4,
+      10,
+      20,
+      40
+    ],
+    "arms": [
+      "C4",
+      "C40",
+      "CnoG"
+    ],
+    "main_expert_epochs": [
+      4,
+      40
+    ],
+    "head_max_epochs": 100,
+    "head_patience": 10,
+    "head_selection": "S_entity_MAE"
+  }
+}

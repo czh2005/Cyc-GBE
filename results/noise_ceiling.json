@@ -1,0 +1,22 @@
+{
+  "all_pampa": {
+    "cohort": "All_PAMPA_6858",
+    "multi_meas_molecules": 50,
+    "pairwise_comparisons": 95,
+    "pairwise_MAE": 0.6963,
+    "pairwise_median_AE": 0.55,
+    "mean_within_mol_SD": 0.464,
+    "mean_within_mol_range": 0.709,
+    "theoretical_MAE_floor_sqrt2": 0.4924
+  },
+  "cycdera_4906": {
+    "cohort": "CycDERA_4906",
+    "multi_meas_molecules": 0,
+    "pairwise_comparisons": 0,
+    "pairwise_MAE": NaN,
+    "pairwise_median_AE": NaN,
+    "mean_within_mol_SD": NaN,
+    "mean_within_mol_range": NaN,
+    "theoretical_MAE_floor_sqrt2": NaN
+  }
+}

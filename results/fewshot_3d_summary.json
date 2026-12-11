@@ -1,0 +1,54 @@
+{
+  "3d_controls": {
+    "RF_2D": {
+      "mol_MAE": 0.4158,
+      "group_MAE": 0.44297
+    },
+    "RF_2D_Static3D": {
+      "mol_MAE": 0.41609,
+      "group_MAE": 0.4465
+    },
+    "RF_2D_MD50": {
+      "mol_MAE": 0.43019,
+      "group_MAE": 0.45027
+    },
+    "MLP_2D": {
+      "mol_MAE": 0.44685,
+      "group_MAE": 0.5171
+    },
+    "MLP_2D_Static3D": {
+      "mol_MAE": 0.45238,
+      "group_MAE": 0.50066
+    },
+    "MLP_2D_MD50": {
+      "mol_MAE": 0.44383,
+      "group_MAE": 0.51279
+    }
+  },
+  "fewshot": {
+    "0": {
+      "CycDERA_Adapter_FS": NaN,
+      "HeadOnly_FS": NaN,
+      "RF_2D": 0.39944,
+      "ZeroShot_Base": 0.4372
+    },
+    "5": {
+      "CycDERA_Adapter_FS": 0.37353,
+      "HeadOnly_FS": 0.36851,
+      "RF_2D": 0.34257,
+      "ZeroShot_Base": NaN
+    },
+    "10": {
+      "CycDERA_Adapter_FS": 0.3487,
+      "HeadOnly_FS": 0.33853,
+      "RF_2D": 0.32894,
+      "ZeroShot_Base": NaN
+    },
+    "20": {
+      "CycDERA_Adapter_FS": 0.32776,
+      "HeadOnly_FS": 0.32201,
+      "RF_2D": 0.30922,
+      "ZeroShot_Base": NaN
+    }
+  }
+}

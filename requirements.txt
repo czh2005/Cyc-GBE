@@ -1,0 +1,15 @@
+# Core verification & tabular analysis (sufficient for scripts/verify_paper_metrics.py)
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+
+# Gradient-boosted decision trees
+catboost>=1.2.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+
+# Cheminformatics & deep learning (for full model retraining)
+rdkit>=2023.9.1
+torch>=2.1.0
+chemprop==1.6.1
